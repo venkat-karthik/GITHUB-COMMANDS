@@ -23,6 +23,19 @@ Check out the `GIT_COMMANDS.txt` file for a detailed list of all Git commands wi
 
 Feel free to contribute by adding more commands or improving existing descriptions!
 
+## 🎯 Quick Start
+
+```bash
+# Clone this repository
+git clone https://github.com/venkat-karthik/GITHUB-COMMANDS.git
+
+# Navigate to the directory
+cd GITHUB-COMMANDS
+
+# Open the commands file
+cat GIT_COMMANDS.txt
+```
+
 ## 📝 License
 
 This project is open source and available for educational purposes.
