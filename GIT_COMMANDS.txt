@@ -280,3 +280,58 @@ git tag <tag-name> <commit>                      Creates a lightweight tag at th
 git tag -a <tag-name> -m "<message>"             Creates an annotated tag at the 
                                                  current commit with a custom message
 
+
+================================================================================
+                      REMOTE REPOSITORIES COMMANDS
+================================================================================
+
+Here are some Git remote repositories commands:
+
+COMMAND                                          DESCRIPTION
+--------------------------------------------------------------------------------
+git fetch                                        Retrieves change from a remote 
+                                                 repository, including new branches 
+                                                 and commit
+
+git fetch <remote>                               Retrieves change from the specified 
+                                                 remote repository
+
+git fetch --prune                                Removes any remote-tracking branches 
+                                                 that no longer exist on the remote 
+                                                 repository
+
+git pull                                         Fetches changes from the remote 
+                                                 repository and merges them into 
+                                                 the current branch
+
+git pull <remote>                                Fetches changes from the specified 
+                                                 remote repository and merges them 
+                                                 into the current branch
+
+git pull --rebase                                Fetches changes from the remote 
+                                                 repository and rebases the current 
+                                                 branch onto the updated branch
+
+git push                                         Pushes local commits to the remote 
+                                                 repository
+
+git push <remote>                                Pushes local commits to the 
+                                                 specified remote repository
+
+git push <remote> <branch>                       Pushes local commits to the 
+                                                 specified branch of the remote 
+                                                 repository
+
+git push --all                                   Pushes all branches to the remote 
+                                                 repository
+
+git remote                                       Lists all remote repositories
+
+git remote add <name> <url>                      Adds a new remote repository with 
+                                                 the specified name and URL
+
+git remote rm <remote>                           Remove a connection to a remote 
+                                                 repository (e.g., origin)
+
+git remote rename <old_name> <new_name>          Rename an existing remote connection
+
