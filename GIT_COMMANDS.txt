@@ -335,3 +335,71 @@ git remote rm <remote>                           Remove a connection to a remote
 
 git remote rename <old_name> <new_name>          Rename an existing remote connection
 
+
+================================================================================
+                         GIT COMPARISON COMMANDS
+================================================================================
+
+Here are some Git comparison commands:
+
+COMMAND                                          DESCRIPTION
+--------------------------------------------------------------------------------
+git show                                         Shows the details of a specific 
+                                                 commit, including its changes
+
+git show <commit>                                Shows the details of the specified 
+                                                 commit, including its changes
+
+
+================================================================================
+                   GIT LOGGING AND REVIEWING COMMANDS
+================================================================================
+
+Here are some Git Logging and Reviewing commands:
+
+COMMAND                                          DESCRIPTION
+--------------------------------------------------------------------------------
+git log                                          Displays the commit history of the 
+                                                 current branch
+
+git log --oneline                                Shows commits in a compact format 
+                                                 (1 line per commit)
+
+git log --graph                                  Displays an ASCII graph of the 
+                                                 branch history alongside log output
+
+git log --all                                    Shows commit logs for all branches
+
+git log --author="Name"                          Shows commits made by a specific 
+                                                 author
+
+git log --since="2 weeks ago"                    Filters commits made in the last 
+                                                 2 weeks
+
+git log --until="2024-12-31"                     Shows commits made before a 
+                                                 specific date
+
+git log <file>                                   Shows the commit history of a 
+                                                 specific file
+
+git log --follow <file>                          Tracks file history including 
+                                                 renames
+
+git show                                         Displays the full details of a 
+                                                 specific commit (diff + metadata)
+
+git show <commit>                                Shows information about the given 
+                                                 commit hash
+
+git blame <file>                                 Shows which commit last modified 
+                                                 each line of a file
+
+git diff                                         Compares working directory and 
+                                                 staging area (unstaged changes)
+
+git diff --staged                                Compares staged changes with the 
+                                                 last commit
+
+git diff <commit1> <commit2>                     Shows the difference between two 
+                                                 commits
+
