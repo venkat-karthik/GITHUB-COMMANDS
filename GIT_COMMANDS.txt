@@ -16,3 +16,34 @@ sudo port selfupdate                    Install Git with MacPorts on Mac OS
 sudo apt-get install git                Install Command for Linux
 git --version                           Shows the current version of your Git
 
+
+================================================================================
+                    GIT CONFIGURATION & SETUP COMMANDS
+================================================================================
+
+Here are Git configuration and setup commands:
+
+COMMAND                                          DESCRIPTION
+--------------------------------------------------------------------------------
+git config --global user.name "Your Name"       Set your Git username globally 
+                                                 for all repositories
+
+git config --global user.email                  Set your Git email address 
+"youremail@example.com"                          globally
+
+git config --global color.ui auto               Set to display colored output in 
+                                                 the terminal for better readability
+
+git config --global alias.<alias-name>          Create a custom alias for a Git 
+<git-command>                                    command to save time
+
+git config --list                                List all Git configuration settings 
+                                                 (global, system, local)
+
+git config --get <key>                           Retrieve the value of a specific 
+                                                 configuration key (e.g., user.name)
+
+git help                                         Display the main help documentation, 
+                                                 showing a list of commonly used 
+                                                 Git commands
+
