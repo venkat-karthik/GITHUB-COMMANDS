@@ -403,3 +403,49 @@ git diff --staged                                Compares staged changes with th
 git diff <commit1> <commit2>                     Shows the difference between two 
                                                  commits
 
+
+================================================================================
+                      GIT MANAGING HISTORY COMMANDS
+================================================================================
+
+Here are some Git managing history commands:
+
+COMMAND                                          DESCRIPTION
+--------------------------------------------------------------------------------
+git revert <commit>                              Creates a new commit that undoes 
+                                                 the changes introduced by the 
+                                                 specified commit
+
+git revert --no-commit <commit>                  Undoes the changes introduced by 
+                                                 the specified commit, but does not 
+                                                 create a new commit
+
+git rebase <branch>                              Reapplies commits on the current 
+                                                 branch onto the tip of the 
+                                                 specified branch
+
+
+================================================================================
+                  GIT REFLOG - RECOVERING LOST COMMITS
+================================================================================
+
+Here are some commands for recovering lost commits:
+
+COMMAND                                          DESCRIPTION
+--------------------------------------------------------------------------------
+git reflog                                       Show history of HEAD changes 
+                                                 (including resets, rebases, 
+                                                 checkouts)
+
+git checkout HEAD@{n}                            Restore a previous HEAD state
+
+git reset --hard HEAD@{n}                        Hard reset to a previous state
+
+
+================================================================================
+                              END OF GUIDE
+================================================================================
+
+Thank you for using this Git Commands Reference Guide!
+For more information, visit: https://git-scm.com/doc
+
