@@ -47,3 +47,24 @@ git help                                         Display the main help documenta
                                                  showing a list of commonly used 
                                                  Git commands
 
+
+================================================================================
+                    INITIALIZING A REPOSITORY COMMANDS
+================================================================================
+
+Here are the Git initializing a repository commands:
+
+COMMAND                                          DESCRIPTION
+--------------------------------------------------------------------------------
+git init                                         Initializes a new Git repository 
+                                                 in the current directory
+
+git init <directory>                             Creates a new Git repository in 
+                                                 the specified directory
+
+git clone <repository_url>                       Clone a repository from a remote 
+                                                 server to your local machine
+
+git clone --branch <branch_name>                 Clones a specific branch from a 
+<repository_url>                                 remote repository
+
