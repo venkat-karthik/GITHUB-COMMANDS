@@ -1,0 +1,18 @@
+================================================================================
+                        GIT COMMANDS REFERENCE GUIDE
+================================================================================
+
+================================================================================
+                        GIT INSTALLATION COMMANDS
+================================================================================
+
+Here are the Git installation commands for different operating systems:
+
+COMMAND                                 DESCRIPTION
+--------------------------------------------------------------------------------
+Git for Windows stand-alone installer  For more Details Read Here
+brew install git                        Install Git with Homebrew on Mac OS
+sudo port selfupdate                    Install Git with MacPorts on Mac OS
+sudo apt-get install git                Install Command for Linux
+git --version                           Shows the current version of your Git
+
